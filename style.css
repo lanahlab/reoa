@@ -1,0 +1,25 @@
+img {
+	width: 350px;
+}
+
+body {
+	text-align: center;
+	font-family: "Arial";
+	background-color: rgb(10, 10, 53);
+	color: azure;
+}
+
+  .button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-weight: 600;
+  }
+
+  .button:hover {
+    background-color: #1d4ed8;
+  }
